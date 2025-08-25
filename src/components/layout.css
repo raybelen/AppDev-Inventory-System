@@ -1,0 +1,36 @@
+.header-styles-container{
+    margin: 0;
+    border-bottom: 2px solid #c4c4c4ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 10px 50px 10px 50px; 
+}
+
+.login-link-style{
+    font-size: x-large;
+    color: black;
+    text-decoration: none;
+}
+
+nav {
+border-right: 2px solid #c4c4c4ff;
+    width: 20%;
+    height: 100vh; 
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start; 
+}
+
+nav a{
+
+    color: black;
+    font-size: 1vw;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    padding: 50px 10px 0px 50px;
+}
+
+

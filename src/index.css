@@ -1,0 +1,12 @@
+@font-face {
+  font-family: 'MyFont';
+  src: url('./assets/fonts/Poppins-Regular.ttf') format('truetype');
+}
+body {
+  font-family: 'MyFont', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
