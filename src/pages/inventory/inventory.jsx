@@ -1,4 +1,4 @@
-import { Header, Navigation } from "../components/layout";
+import { Header, Navigation } from "../../components/layout";
 
 function Inventory(){
 
@@ -6,6 +6,10 @@ function Inventory(){
         <>
             <Header></Header>
             <Navigation></Navigation>
+
+            <div>
+                <h1>Inventory</h1>
+            </div>
         </>
 
     );

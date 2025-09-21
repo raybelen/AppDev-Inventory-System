@@ -1,12 +1,13 @@
 import './App.css';
-import Login from './pages/login';
+import Login from './pages/login/login';
+
 
 function App() {
   return (
-    <div className="App">
-        <h1>Inventory Management System</h1>
-        <Login />
-    </div>
+    <>
+      <Login/>
+    </>
+    
   );
 }
 

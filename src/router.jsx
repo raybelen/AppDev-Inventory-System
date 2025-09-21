@@ -1,9 +1,9 @@
 
 import { createBrowserRouter } from "react-router-dom";
 import App from "./App";
-import Dashboard from "./pages/dashboard";
-import Inventory from "./pages/inventory";
-import Settings from "./pages/settings";
+import Dashboard from "./pages/dashboard/dashboard";
+import Inventory from "./pages/inventory/inventory";
+import Settings from "./pages/settings/settings";
 import { Header } from "./components/layout";
 import { Navigation } from "./components/layout";
 
