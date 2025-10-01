@@ -11,7 +11,7 @@ function Login(){
     const navigate = useNavigate();
 
     const handleLogin = () => {
-        navigate('pages/dashboard');
+        navigate('pages/home');
     }
     
     return (

@@ -8,7 +8,7 @@ function Header(){
         <>
             <header>
                 <div className = "header-styles-container">
-                    <Link to = '/pages/dashboard' className="logo-styles">
+                    <Link to = '/pages/home' className="logo-styles">
                         Inventory Management
                     </Link>
                     
@@ -22,8 +22,8 @@ function Navigation(){
     return(
         <>
             <nav>
-                <Link to= '/pages/dashboard' >Dashboard</Link>
-                <Link to= '/pages/inventory'>Inventory</Link>
+                <Link to= '/pages/home' >Home</Link>
+                <Link to= '/pages/items'>Items</Link>
                 <Link to= '/pages/settings' >Settings</Link>
             </nav>
         </>
